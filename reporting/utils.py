@@ -92,7 +92,7 @@ def send_weekly_summary(use_date=None):
             if r["new_site"] is True:
                 new_sites_visited_ct += 1
 
-    sdate = next(list(counts.keys())).strftime("%m/%d")
+    sdate = next(iter(counts.keys())).strftime("%m/%d")
     edate = list(counts.keys())[-1].strftime("%m/%d")
     startend_date_str = f"{sdate} - {edate}"
 
